@@ -25,7 +25,6 @@ public class ReverseArray {
 
             // Move pointers
             start++;
-            end--;
         }
     }
 }
